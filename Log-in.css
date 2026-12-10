@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: #eee9e2;
+  color: #070707(19, 18, 18);
+}
+/* PIN VERIFICATION MODAL */
+.pin-content {
+    text-align: center;
+}
+
+.pin-icon {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+#wallet-pin {
+    text-align: center;
+    font-size: 22px;
+    letter-spacing: 8px;
+    border: 1px solid #f0b184;
+}
+
+#pin-message {
+    color: #970d08;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+#pin-modal {
+    z-index: 10000;
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 420px;
+  padding: 30px;
+  border-radius: 20px;
+  background: #f8f5f0;
+  box-shadow: 0 10px 35px  #550f0a2e;
+}
+
+input::placeholder {
+    color:  #070707;
+    opacity: 1;
+}
+
+.logo {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 7px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: transparent;
+  color: #101820;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+h1, .tagline {
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 5px;
+}
+
+.tagline {
+  margin-top: 0;
+  color: #94877e;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 12px;
+  border: 0;
+  border-radius: 9px;
+  background:#f1a978;
+  color: white;
+  cursor: pointer;
+}
+
+.tabs button.active {
+  background:  #970d08;
+  color:#f1a978;
+  font-weight: bold;
+}
+
+h2 {
+  font-size: 21px;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin: 14px 0 7px;
+  color:#94877e;
+  font-size: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #970d08;
+  border-radius: 9px;
+  outline: none;
+  background: #f1a978;
+  color: black;
+}
+
+input:focus {
+  border-color: #970d08;
+}
+
+.main-btn {
+  width: 100%;
+  margin-top: 22px;
+  padding: 14px;
+  border: 0;
+  border-radius: 9px;
+  background:  #970d08;
+  color: #f1a978;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.main-btn:hover {
+  background:  #970d08;
+}
+
+.message {
+  min-height: 20px;
+  font-size: 14px;
+  color: white;
+}
+
+[hidden] {
+  display: none !important;
+}

@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PitakaBai</title>
+
+    <link rel="stylesheet" href="PitakaBai.css">
+</head>
+
+<body>
+
+<main class="wallet-container">
+
+    <header class="header">
+
+        <div class="brand">
+            <img src="logopitaka.png" alt="logopitaka" class="logo">
+
+            <div>
+                <h2>PitakaBai</h2>
+                <p>Good day! Sana all may laman ang PITAKABAI.</p>
+            </div>
+        </div>
+
+        <button class="profile" data-page="profile" type="button">
+            PitakaBai
+        </button>
+
+    </header>
+
+    <section class="page active" id="home">
+
+        <section class="greeting">
+            <div>
+                <p>Welcome back!</p>
+                <h2 id="greeting">GOOD DAY!</h2>
+            </div>
+
+            <div class="greeting-mark">✦</div>
+        </section>
+
+        <section class="balance-card">
+
+            <div class="balance-top">
+                <p>Available balance</p>
+                <span class="wallet-tag">PITAKABAI</span>
+            </div>
+
+            <div class="balance-row">
+
+                <h1 id="balance">₱1,500.00</h1>
+
+                <button id="toggle-balance" type="button">
+                    ◉
+                </button>
+
+            </div>
+
+            <div class="card-bottom">
+
+                <div>
+                    <small>ACCOUNT NAME</small>
+                    <strong id="home-name">Peso Slayer</strong>
+                </div>
+
+                <div>
+                    <small>ACCOUNT NUMBER</small>
+                    <strong id="home-number">•••• 5318</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="quick-actions">
+            
+            
+<div class="action-buttons">
+
+    <button class="action-btn cash-in"
+        id="cash-in-shortcut"
+        data-action="cashin">
+        <span class="action-icon">＋</span>
+        <p>Cash In</p>
+    </button>
+
+    <button class="action-btn send-money"
+        id="send-shortcut"
+        data-action="send">
+        <span class="action-icon">↗</span>
+        <p>Send Money</p>
+    </button>
+
+    <button class="action-btn bills"
+        id="bills-shortcut"
+        data-action="bills">
+        <span class="action-icon">▤</span>
+        <p>Pay Bills</p>
+    </button>
+
+    <button class="action-btn load"
+        id="load-shortcut"
+        data-action="load">
+        <span class="action-icon">▰</span>
+        <p>Buy Load</p>
+    </button>
+
+</div>
+
+        </section>
+
+        <section class="promo-card">
+
+            <div>
+                <span class="promo-label">PITAKABAI TIP</span>
+
+                <h3>Every peso has a purpose, Mine as magastos.</h3>
+
+                <p>
+                    Keep track of your wallet activities in one place.
+                </p>
+            </div>
+
+            <div class="promo-symbol">₱</div>
+
+        </section>
+
+        <section class="history">
+
+            <div class="section-heading">
+                <div>
+                    <h3>Recent Transactions</h3>
+                    <p>Your latest wallet activities</p>
+                </div>
+
+                <button class="view-all" data-page="activity">
+                    View All
+                </button>
+            </div>
+
+            <ul id="recent-list"></ul>
+
+        </section>
+
+    </section>
+
+    <section class="page" id="wallet">
+
+        <div class="page-heading">
+            <h2>My Wallet</h2>
+            <p>Manage and monitor your money.</p>
+        </div>
+
+        <div class="balance-card">
+
+            <div class="balance-top">
+                <p>Available Balance</p>
+                <span class="wallet-tag">PITAKABAI</span>
+            </div>
+
+            <h1 id="wallet-balance">₱1,500.00</h1>
+
+            <div class="card-bottom">
+
+                <div>
+                    <small>ACCOUNT NAME</small>
+                    <strong id="wallet-name">Peso Slayer</strong>
+                </div>
+
+                <div>
+                    <small>ACCOUNT NUMBER</small>
+                    <strong>•••• 5318</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="summary-grid">
+
+            <div class="summary-card">
+                <span>↙</span>
+                <p>Total Cash In</p>
+                <h3 id="total-in">₱0.00</h3>
+            </div>
+
+            <div class="summary-card">
+                <span>↗</span>
+                <p>Total Expenses</p>
+                <h3 id="total-out">₱0.00</h3>
+            </div>
+
+        </div>
+
+
+        <div class="panel">
+
+            <h3>Wallet Services</h3>
+
+            <button class="service-button" data-action="cashin">
+                ＋ Cash In
+            </button>
+
+            <button class="service-button" data-action="send">
+                ↗ Send Money
+            </button>
+
+        </div>
+
+
+        <h3 class="section-title">Wallet Transactions</h3>
+
+        <ul id="wallet-list"></ul>
+
+    </section>
+
+    <section class="page" id="qr">
+
+        <div class="page-heading">
+            <h2>QR Payment</h2>
+            <p>Receive or simulate wallet payments.</p>
+        </div>
+
+        <div class="panel qr-panel">
+
+            <h3>My PitakaBai QR</h3>
+
+            <div class="qr-code" id="qr-code">
+                <img src="qr-code.png" alt="qr-code">
+            </div>
+
+            <h3 id="qr-name">Peso Slayer</h3>
+
+            <p id="qr-number">Wallet ID: 5318</p>
+
+            <p class="notice">
+                Demo QR display only. This is not scannable.
+            </p>
+
+        </div>
+
+
+        <div class="panel">
+
+            <h3>Pay Using Wallet ID</h3>
+
+            <form id="qr-form">
+
+                <label for="qr-receiver">
+                    Receiver Wallet Number
+                </label>
+
+                <input type="text"
+                    id="qr-receiver"
+                    placeholder="Enter receiver wallet number"
+                    required>
+
+                <label for="qr-amount">Payment Amount</label>
+
+                <input type="number"
+                    id="qr-amount"
+                    min="0.01"
+                    step="0.01"
+                    placeholder="₱0.00"
+                    required>
+
+                <button type="submit" class="primary-btn">
+                    Confirm QR Payment
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <section class="page" id="activity">
+
+        <div class="page-heading">
+            <h2>Transaction Activity</h2>
+            <p>All your wallet activities in one place.</p>
+        </div>
+
+
+        <div class="filter-buttons">
+
+            <button class="filter-btn selected" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="in">
+                Cash In
+            </button>
+
+            <button class="filter-btn" data-filter="out">
+                Expenses
+            </button>
+
+        </div>
+
+
+        <div class="panel">
+
+            <h3>Transaction History</h3>
+
+            <ul id="activity-list"></ul>
+
+        </div>
+
+    </section>
+
+    <section class="page" id="profile">
+
+        <div class="page-heading">
+            <h2>My Profile</h2>
+            <p>Manage your personal information.</p>
+        </div>
+
+
+        <div class="panel profile-panel">
+
+            <div class="avatar" id="avatar">LP</div>
+
+            <h2 id="profile-name">Peso Slayer</h2>
+
+            <p>PitakaBai Wallet User</p>
+
+        </div>
+
+        <div class="panel">
+
+            <h3>Account Information</h3>
+
+            <form id="profile-form">
+
+                <label for="edit-name">Full Name</label>
+
+                <input type="text"
+                    id="edit-name"
+                    maxlength="50"
+                    required>
+
+                <label>Wallet Number</label>
+
+                <input type="text"
+                    value="09128583791"
+                    disabled>
+
+                <button type="submit" class="primary-btn">
+                    Save Changes
+                </button>
+
+            </form>
+
+        </div>
+
+        <button id="reset-account" class="danger-btn">
+            Reset Demo Account
+        </button>
+
+        <button id="logout" class="logout-btn">
+            Log Out
+        </button>
+
+    </section>
+
+    <div class="modal" id="transaction-modal">
+
+        <div class="modal-content">
+
+            <button type="button"
+                class="close-modal"
+                id="close-modal">
+                &times;
+            </button>
+
+            <h2 id="modal-title">Cash In</h2>
+
+            <p id="modal-subtitle">
+                Enter your transaction details.
+            </p>
+
+
+            <form id="modal-form">
+
+                <div id="modal-fields"></div>
+
+                <button type="submit" class="confirm-btn">
+                    Confirm Transaction
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+<div class="modal" id="pin-modal">
+    <div class="modal-content pin-content">
+
+        <h2>Welcome to PitakaBai!</h2>
+        <p>Please enter your 6-digit wallet PIN to continue.</p>
+
+        <form id="pin-form">
+            <input
+                type="password"
+                id="wallet-pin"
+                maxlength="6"
+                inputmode="numeric"
+                pattern="[0-9]{6}"
+                placeholder="Enter your 6-digit PIN"
+                required
+            >
+
+            <p id="pin-message"></p>
+
+            <button type="submit" class="confirm-btn">
+                Verify PIN
+            </button>
+        </form>
+
+    </div>
+</div>
+
+
+    <nav class="bottom-nav">
+
+        <button class="nav-item active" data-page="home">
+            <img src="home.png" alt="home">
+            <span>Home</span>
+        </button>
+
+        <button class="nav-item" data-page="wallet">
+            <img src="wallet.png" alt="wallet">
+            <span>Wallet</span>
+        </button>
+
+        <button class="nav-scan" data-page="qr">
+            <img src="QR code.png" alt="Qr-code">
+        </button>
+
+        <button class="nav-item" data-page="activity">
+            <img src="activity.png" alt="activity">
+            <span>Activity</span>
+        </button>
+
+        <button class="nav-item" data-page="profile">
+            <img src="profile.png" alt="profile">
+            <span>Profile</span>
+        </button>
+
+    </nav>
+
+
+    <footer>
+        © 2026 PitakaBai. All rights reserved.
+    </footer>
+
+</main>
+
+<script src="auth.js"></script>
+<script src="PitakaBai.js"></script>
+
+</body>
+</html>

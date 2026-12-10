@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PitakaBai | Login</title>
+  <link rel="stylesheet" href="Log-in.css">
+</head>
+<body>
+  <main class="auth-container">
+   <img src="logopitaka.png" alt="logopitaka" class="logo">
+    <h1>PitakaBai</h1>
+    <p class="tagline">Your money, your control.</p>
+
+    <div class="tabs">
+      <button id="login-tab" class="active" type="button">Log In</button>
+      <button id="register-tab" type="button">Create Account</button>
+    </div>
+
+    <form id="login-form">
+      <h2>Welcome Back!</h2>
+      <label for="login-email">Email Address</label>
+      <input id="login-email" type="email" required placeholder="Enter your email">
+
+      <label for="login-password">Password</label>
+      <input id="login-password" type="password" required placeholder="Enter your password">
+
+      <button class="main-btn" type="submit">Log In</button>
+      <p id="login-message" class="message"></p>
+    </form>
+
+    <form id="register-form" hidden>
+      <h2>Create Your Account</h2>
+      <label for="register-name">Full Name</label>
+      <input id="register-name" type="text" required placeholder="Enter your name">
+
+      <label for="register-email">Email Address</label>
+      <input id="register-email" type="email" required placeholder="Enter your email">
+
+      <label for="register-password">Create Password</label>
+      <input id="register-password" type="password" minlength="6" required placeholder="At least 6 characters">
+
+      <label for="confirm-password">Confirm Password</label>
+      <input id="confirm-password" type="password" minlength="6" required placeholder="Repeat your password">
+
+      <label for="register-pin">Create 6-Digit Wallet PIN</label>
+      <input id="register-pin" type="password" inputmode="numeric" maxlength="6" pattern="[0-9]{6}" required placeholder="Enter 6 digits">
+
+      <label for="confirm-pin">Confirm Wallet PIN</label>
+      <input id="confirm-pin" type="password" inputmode="numeric" maxlength="6" pattern="[0-9]{6}" required placeholder="Repeat your PIN">
+
+      <button class="main-btn" type="submit">Create Account</button>
+      <p id="register-message" class="message"></p>
+    </form>
+  </main>
+
+  <script src="Log-in.js"></script>
+
+</body>
+</html>
